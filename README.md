@@ -44,24 +44,23 @@ Laborationerna körs i Google Colab.
     - `Lab_1_Lektion_5_Intelligenta_Algoritmer.ipynb` — Avancerade algoritmer.
     - `Lab_1_Snabbguide_För_Elever.md` — Snabbguide för elever.
 
-  - `Labb_3_Del1_LM_lektioner/`: **Del 1 av 2 – Grundkurs i Maskininlärning** (interaktiv med sliders, Colab-grunder i Lektion 1, quiz, elevguide och facit). Börja i `START_HAR_Del1.md`.
+  - `Labb_3_Del1_LM_lektioner/`: **Del 1 av 2 – Grundkurs på Iris (E–C)** (interaktiv med sliders, Colab-grunder i Lektion 1, quiz, elevguide och facit). Börja i `START_HAR_Del1.md`.
     - `START_HAR_Del1.md` — Översikt och direkta Colab-länkar för Del 1.
     - `Lab_3_Lektion_1_Vad_Ar_ML.ipynb` — Notebook-grunder i Colab (Del 0) + Intro till ML.
     - `Lab_3_Lektion_2_Utforska_Iris.ipynb` — Utforska Iris-datasetet.
     - `Lab_3_Lektion_3_Trana_Modell.ipynb` — Träna en modell (beslutsträd & overfitting).
-    - `Lab_3_Lektion_4_Confusion_Matrix.ipynb` — Utvärdering med confusion matrix, Precision, Recall & F1.
-    - `Lab_3_Lektion_5_Fraud_Detection.ipynb` — Bedrägeridetektion, threshold & ROC (leder vidare till Del 2).
+    - `Lab_3_Lektion_4_Confusion_Matrix.ipynb` — Confusion matrix, Precision, Recall & F1 (leder vidare till Del 2).
     - `Lab_3_Facit.ipynb` — Lösningar / facit.
     - `Lab_3_Lärarguide.md` — Lärarguide.
     - `Lab_3_Snabbguide_För_Elever.md` — Snabbguide för elever.
     - `PLAN_SupervisedLearning_Lärkurs.md` — Plan/didaktik för kursdelen.
 
-  - `Labb_3_Del2_LM_lektioner/`: **Del 2 av 2 – Fortsättning: Ren Python-kod, XGBoost & B–A-fördjupning (AI-1)**. Börja i `START_HAR_Del2.md`.
-    - `START_HAR_Del2.md` — Studieplan med direktspår (`Lektion 6 → 7 → 8`) och valfritt repetitionsspår (`Lektion 1–5`).
-    - `Lektion_1_Intro_Data.ipynb` – `Lektion_5_Bedragerier.ipynb` — Valfri repetition i ren kod (samt XGBoost-intro på Iris i Lektion 3–4).
-    - `Lektion_6_Trana_Bedrageri_AI.ipynb` — XGBoost på bedrägeridata med stratifierad split.
-    - `Lektion_7_Battre_Utvardering.ipynb` — `scale_pos_weight`, Precision/Recall och etik.
-    - `Lektion_8_Fordjupning_BA.ipynb` — Fördjupning och självständig B–A-uppgift (overfitting, validering/korsvalidering, modelljämförelse, F1/PR-kurva, beslutströskel, självrättande koduppgifter och skriftlig analys).
+  - `Labb_3_Del2_LM_lektioner/`: **Del 2 av 2 – Fördjupning & Kreditkortsbedrägerier (mot B–A i AI-1)**. Börja i `START_HAR_Del2.md`.
+    - `START_HAR_Del2.md` — Studieplan och direkta Colab-länkar för Del 2.
+    - `Del2_Lektion_1_Iris_Fordjupning_XGBoost.ipynb` — Iris-fördjupning i ren kod: `stratify=y`, XGBoost, `StratifiedKFold`-korsvalidering och overfitting.
+    - `Del2_Lektion_2_Bedragerier_Obalans_Interaktiv.ipynb` — Kreditkortsbedrägerier, klassobalans, Accuracy Paradox, threshold-slider & ROC.
+    - `Del2_Lektion_3_XGBoost_Metodik_och_PRAUC.ipynb` — Trevägsuppdelning (undvik data leakage), `scale_pos_weight`, `Pipeline`, PR-AUC & `predict_proba`.
+    - `Del2_Lektion_4_Sjalvstandig_BA_Uppgift.ipynb` — Självständig B–A-uppgift: självrättande koduppgifter (`assert`), skriftlig analys och C/B/A-bedömningsmatris.
 
   - `Original/`: Ursprungliga notebooks och resurser från kursmaterialet.
     - Exempelnotebooks: `Lab_1_Cleaner_Robot.ipynb`, `Lab_1_Tic_Tac_Toe.ipynb`, bildklassificering och supervised learning-notebooks.
