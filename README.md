@@ -55,7 +55,7 @@ Laborationerna körs i Google Colab.
     - `Lab_3_Snabbguide_För_Elever.md` — Snabbguide för elever.
     - `PLAN_SupervisedLearning_Lärkurs.md` — Plan/didaktik för kursdelen.
 
-  - `Labb_3.1_LM_lektioner/`: Ytterligare ML-lektioner och övningar.
+  - `Labb_3.1_LM_lektioner/`: Självstudiekurs i ML (inkl. självfacit och fördjupning mot B–A i AI-1).
     - `Lektion_1_Intro_Data.ipynb`
     - `Lektion_2_Traning_Test.ipynb`
     - `Lektion_3_Bygga_AI.ipynb`
@@ -63,6 +63,7 @@ Laborationerna körs i Google Colab.
     - `Lektion_5_Bedragerier.ipynb`
     - `Lektion_6_Trana_Bedrageri_AI.ipynb`
     - `Lektion_7_Battre_Utvardering.ipynb`
+    - `Lektion_8_Fordjupning_BA.ipynb` — Fördjupning och självständig B–A-uppgift (overfitting, validering/korsvalidering, modelljämförelse, F1/PR-kurva, beslutströskel och analys).
 
   - `Original/`: Ursprungliga notebooks och resurser från kursmaterialet.
     - Exempelnotebooks: `Lab_1_Cleaner_Robot.ipynb`, `Lab_1_Tic_Tac_Toe.ipynb`, bildklassificering och supervised learning-notebooks.
