@@ -1,0 +1,1 @@
+Skriv commitmeddelanden på svenska. Håll ämnesraden kort och beskriv ändringen tydligt.
